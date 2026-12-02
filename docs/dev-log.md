@@ -27,3 +27,4 @@
 - 2026-11-06: Review hasil clustering
 - 2026-11-06: Catat rencana optimasi query
 - 2026-12-02: Cek ulang dependency FastAPI
+- 2026-12-02: Rapihin dokumentasi endpoint
