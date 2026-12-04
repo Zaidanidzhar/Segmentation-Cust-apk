@@ -30,3 +30,4 @@
 - 2026-12-02: Rapihin dokumentasi endpoint
 - 2026-12-02: Rapihin dokumentasi endpoint
 - 2026-12-04: Cek ulang dependency FastAPI
+- 2026-12-04: Rapihin dokumentasi endpoint
