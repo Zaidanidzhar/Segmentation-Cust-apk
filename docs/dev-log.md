@@ -32,3 +32,4 @@
 - 2026-12-04: Cek ulang dependency FastAPI
 - 2026-12-04: Rapihin dokumentasi endpoint
 - 2026-12-04: Update catatan setup environment
+- 2026-12-04: Catat rencana optimasi query
