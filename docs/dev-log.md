@@ -34,3 +34,4 @@
 - 2026-12-04: Update catatan setup environment
 - 2026-12-04: Catat rencana optimasi query
 - 2026-12-05: Cek ulang dependency FastAPI
+- 2026-12-08: Catat ide fitur dashboard Laravel
