@@ -11,6 +11,8 @@ skripsi S1 Teknik Informatika (STMIK Mardira Indonesia, 2026).
 - 4 segmen: Champion, Loyal Customer, At Risk, Hibernate/Churn
 - Evaluasi: Silhouette Score 0.5438 | Davies-Bouldin Index 0.5193
 - Jumlah klaster (k) ditentukan dengan [Elbow Method / Silhouette]
+![Elbow](docs/Elbow.jpg)
+![Dashboard](docs/sillhouete.jpg)
 
 ## Fitur
 - Import data transaksi (CSV/Excel)
@@ -21,6 +23,7 @@ skripsi S1 Teknik Informatika (STMIK Mardira Indonesia, 2026).
 ## Arsitektur
 Laravel (dashboard) -> FastAPI (K-Means, scikit-learn) -> MySQL
 [tambahkan diagram alur di docs/images/architecture.png]
+![Diagram Alur](docs/diagram%20alur.jpeg)
 
 ## Tech Stack
 Laravel, Blade, Tailwind CSS, Python, FastAPI, scikit-learn, pandas, NumPy, MySQL
