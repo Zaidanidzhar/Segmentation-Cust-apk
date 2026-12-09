@@ -4,8 +4,8 @@ Aplikasi web untuk segmentasi pelanggan potensial pada industri konveksi
 menggunakan model RFM dan algoritma K-Means Clustering. Dikembangkan sebagai
 skripsi S1 Teknik Informatika (STMIK Mardira Indonesia, 2026).
 
+![Dashboard Admin](docs/images/dashboard-admin.png)
 ![Dashboard](docs/images/dashboard.png)
-
 ## Hasil
 - Dataset: 610 baris transaksi, 322 pelanggan unik
 - 4 segmen: Champion, Loyal Customer, At Risk, Hibernate/Churn
