@@ -11,8 +11,8 @@ skripsi S1 Teknik Informatika (STMIK Mardira Indonesia, 2026).
 - 4 segmen: Champion, Loyal Customer, At Risk, Hibernate/Churn
 - Evaluasi: Silhouette Score 0.5438 | Davies-Bouldin Index 0.5193
 - Jumlah klaster (k) ditentukan dengan [Elbow Method / Silhouette]
-![Elbow](docs/Elbow.jpg)
-![Dashboard](docs/sillhouete.jpg)
+  
+![Elbow](docs/Elbow.jpg) ![Dashboard](docs/sillhouete.jpg)
 
 ## Fitur
 - Import data transaksi (CSV/Excel)
